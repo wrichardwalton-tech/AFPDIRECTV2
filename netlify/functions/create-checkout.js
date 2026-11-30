@@ -71,7 +71,7 @@ exports.handler = async (event) => {
   params.append("line_items[0][price_data][currency]", "usd");
   params.append("line_items[0][price_data][unit_amount]", String(unitAmount));
   params.append("line_items[0][price_data][recurring][interval]", "month");
-  params.append("line_items[0][price_data][product_data][name]", "AFP Direct + Sedera Membership");
+  params.append("line_items[0][price_data][product_data][name]", "Xenith Health + Sedera Membership");
   params.append(
     "line_items[0][price_data][product_data][description]",
     `${payload.household || "membership"} · IUA $${payload.iua || "—"} · start ${payload.startDate || "TBD"}`
